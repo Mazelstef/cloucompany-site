@@ -1,0 +1,12 @@
+/* V50 — réduire l’espace avant le premier carrousel. */
+body.page-complete-gallery .realisation-intro {
+  padding-bottom: 0;
+}
+
+body.page-complete-gallery .realisation-intro .page-lede {
+  margin-bottom: 0;
+}
+
+body.page-complete-gallery .compass-gallery {
+  padding-top: clamp(12px, 1.25vw, 22px);
+}

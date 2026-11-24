@@ -1,0 +1,4 @@
+/* V28 — align page introductions with the shared content grid. */
+.page-title.page-width {
+  max-width: var(--page);
+}

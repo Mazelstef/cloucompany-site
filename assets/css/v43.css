@@ -1,0 +1,38 @@
+/* V43 — ajouter l’accès direct Galerie ! sans comprimer la navigation. */
+body.site-v02 .masthead .masthead__nav {
+  grid-template-columns: .72fr .95fr .72fr 1.25fr .95fr .72fr 1.42fr .72fr;
+}
+
+@media (min-width: 1025px) {
+  body.site-v02 .nav-inner {
+    width: min(1400px, calc(100% - 48px));
+    gap: 18px;
+  }
+
+  body.site-v02 .primary-nav {
+    gap: clamp(8px, 1.15vw, 20px);
+  }
+
+  body.site-v02 .primary-nav a {
+    font-size: clamp(12px, .73vw, 14px);
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 1260px) {
+  body.site-v02 .nav-inner {
+    width: calc(100% - 36px);
+    gap: 12px;
+  }
+
+  body.site-v02 .nav-brand--image {
+    width: 136px;
+  }
+
+  body.site-v02 .primary-nav {
+    gap: 8px;
+  }
+
+  body.site-v02 .primary-nav a {
+    font-size: 12px;
+  }
+}

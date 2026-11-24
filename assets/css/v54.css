@@ -1,0 +1,39 @@
+/* V54 — rapprocher le rendu de la galerie de ses références. */
+body.page-complete-gallery .compass-carousel__copy > p:not(.eyebrow):not(.compass-carousel__caption) {
+  color: #613631;
+  font-family: var(--serif);
+  text-align: left;
+  text-align-last: auto;
+}
+
+@media (min-width: 1201px) {
+  body.page-complete-gallery .compass-carousel__copy > p:not(.eyebrow):not(.compass-carousel__caption) {
+    text-align: justify;
+    text-align-last: left;
+  }
+}
+
+@media (min-width: 851px) and (max-width: 1200px) {
+  body.page-complete-gallery .compass-carousel__copy {
+    padding: clamp(20px, 2.4vw, 29px);
+  }
+
+  body.page-complete-gallery .compass-carousel__copy h2 {
+    font-size: clamp(28px, 3.1vw, 40px);
+  }
+
+  body.page-complete-gallery .compass-carousel__copy > p:not(.eyebrow):not(.compass-carousel__caption) {
+    font-size: clamp(17px, 1.55vw, 19px);
+    line-height: 1.55;
+  }
+
+  body.page-complete-gallery .compass-carousel--northwest .compass-carousel__copy > p:not(.eyebrow):not(.compass-carousel__caption)::before,
+  body.page-complete-gallery .compass-carousel--southeast .compass-carousel__copy > p:not(.eyebrow):not(.compass-carousel__caption)::after {
+    content: none;
+    float: none;
+    width: auto;
+    height: auto;
+    margin: 0;
+    shape-outside: none;
+  }
+}

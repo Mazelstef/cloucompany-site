@@ -1,0 +1,10 @@
+/* V49 — rapprocher le titre de la page Mon métier du bandeau. */
+body.page-complete-gallery .realisation-intro {
+  margin-top: 0;
+}
+
+@media (max-width: 760px) {
+  body.page-complete-gallery .realisation-intro {
+    padding-top: 30px;
+  }
+}

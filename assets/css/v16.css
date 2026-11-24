@@ -1,0 +1,59 @@
+/* V16 — prominent, clickable proof of décennale insurance. */
+.hero__trust {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  margin-top: 18px;
+}
+.hero__trust .hero__signature { max-width: 310px; margin: 0; }
+
+.insurance-stamp {
+  box-sizing: border-box;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 5px;
+  width: 194px;
+  aspect-ratio: 1;
+  padding: 16px;
+  flex: 0 0 auto;
+  border: 3px solid #a62f32;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 5px #fffaf7, inset 0 0 0 7px #a62f32, 0 12px 25px #6f2b2b1a;
+  background: #fffaf7;
+  color: #98282c;
+  text-align: center;
+  text-decoration: none;
+  transform: rotate(-6deg);
+  transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease;
+}
+.insurance-stamp:hover { transform: rotate(-2deg) scale(1.035); box-shadow: inset 0 0 0 5px #fffaf7, inset 0 0 0 7px #98282c, 0 15px 29px #6f2b2b2b; background: #fff5f1; }
+.insurance-stamp:focus-visible { outline: 3px solid #292a28; outline-offset: 5px; }
+.insurance-stamp__top { font-size: 10px; font-weight: 800; letter-spacing: .19em; text-transform: uppercase; }
+.insurance-stamp__title { font: 800 22px/1.05 var(--sans, Arial, sans-serif); letter-spacing: .035em; text-transform: uppercase; }
+.insurance-stamp__year { font-size: 12px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+.insurance-stamp__action { margin-top: 2px; font-size: 10px; font-weight: 650; letter-spacing: .02em; }
+.insurance-stamp__action span { font-size: 13px; }
+.insurance-stamp--hero { width: 150px; }
+.insurance-stamp--hero .insurance-stamp__title { font-size: 18px; }
+.insurance-stamp--services { justify-self: center; }
+.method-insurance-proof { grid-template-columns: minmax(0, 1fr) 210px; }
+
+@media (max-width: 760px) {
+  .method-insurance-proof { grid-template-columns: 1fr; }
+  .method-insurance-proof .insurance-stamp { justify-self: center; }
+}
+@media (max-width: 460px) {
+  .hero__trust { align-items: flex-start; gap: 14px; }
+  .insurance-stamp--hero { width: 132px; padding: 12px; }
+  .insurance-stamp--hero .insurance-stamp__title { font-size: 16px; }
+  .insurance-stamp--hero .insurance-stamp__top { font-size: 9px; }
+  .insurance-stamp--hero .insurance-stamp__year, .insurance-stamp--hero .insurance-stamp__action { font-size: 9px; }
+}
+@media (max-width: 360px) {
+  .hero__trust { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .insurance-stamp { transition: none; }
+}

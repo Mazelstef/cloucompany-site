@@ -1,0 +1,20 @@
+﻿/* V25 — bandeau un peu plus lisible. */
+body.site-v02 .masthead__service-line {
+  font-size: clamp(15px, 1.3vw, 24px);
+}
+
+@media (max-width: 760px) {
+  body.site-v02 .masthead__service-line {
+    font-size: clamp(9px, 2.5vw, 12px);
+  }
+}
+
+@media (max-width: 480px) {
+  body.site-v02 .masthead__service-line {
+    height: clamp(24px, 7vw, 32px);
+    padding-inline: 7px;
+    letter-spacing: .01em;
+    line-height: 1.05;
+    white-space: normal;
+  }
+}

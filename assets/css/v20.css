@@ -1,0 +1,85 @@
+/* V20 — a tighter, more even rhythm across the site. */
+body.site-v02:not(.page-realisation) .section {
+  padding-block: clamp(26px, 2.2vw, 34px);
+}
+
+body.site-v02:not(.page-realisation) .section + .section {
+  padding-top: clamp(18px, 1.6vw, 26px);
+}
+
+body.site-v02:not(.page-realisation) .page-title {
+  padding-bottom: clamp(16px, 1.8vw, 24px);
+}
+
+body.site-v02:not(.page-realisation) .page-main {
+  padding-block: clamp(28px, 2.6vw, 38px) clamp(36px, 3.5vw, 50px);
+}
+
+body.site-v02 .section-heading {
+  margin-bottom: clamp(16px, 1.8vw, 22px);
+}
+
+body.site-v02 .section-heading > p:last-child { margin-bottom: 0; }
+body.site-v02 .section-heading--row { gap: 18px; margin-bottom: 14px; }
+body.site-v02 h2 { margin-bottom: 13px; }
+body.site-v02 h3 { margin-bottom: 9px; }
+
+body.site-v02 .hero {
+  padding-block: clamp(32px, 3.6vw, 54px);
+}
+
+body.site-v02 .intro-section {
+  padding-block: clamp(32px, 3.6vw, 50px);
+}
+
+body.site-v02 .services-section { padding-bottom: clamp(38px, 4vw, 54px); }
+body.site-v02 .method-section { padding-block: clamp(32px, 3.5vw, 48px); }
+body.site-v02 .assurance-section { padding-block: clamp(32px, 3.5vw, 48px); }
+body.site-v02 .gallery-teaser,
+body.site-v02 .budget-band { padding-block: clamp(32px, 3.4vw, 48px); }
+
+body.site-v02 .method-grid { gap: clamp(28px, 4vw, 58px); }
+body.site-v02 .method-copy > p:not(.eyebrow) { margin-bottom: 16px; }
+body.site-v02 .steps-list li { padding-bottom: 18px; }
+body.site-v02 .steps-list li + li { padding-top: 16px; }
+body.site-v02 .method-insurance-proof { gap: 18px 28px; padding: clamp(18px, 2.2vw, 28px); }
+
+body.site-v02 .journey-hours { margin-top: 14px; padding: 15px 19px; }
+body.site-v02 .journey-relationship__links { margin-top: 13px; }
+body.site-v02 .story-block { gap: clamp(22px, 4vw, 54px); padding-block: 24px 30px; }
+body.site-v02 .quote-panel { margin-top: 22px; padding: clamp(22px, 3vw, 34px); }
+body.site-v02 .gallery-intro { gap: 22px; margin-bottom: 22px; }
+body.site-v02 .project-grid { gap: 18px; }
+body.site-v02 .progression-section { margin: 0; padding-block: clamp(30px, 3.4vw, 44px); }
+body.site-v02 .progression-heading { margin-bottom: 17px; }
+body.site-v02 .progression-note { margin-top: 12px; }
+
+body.site-v02 .closing-cta {
+  margin-bottom: clamp(38px, 4vw, 52px);
+  padding: clamp(23px, 3vw, 36px);
+}
+
+body.site-v02 .closing-cta--compact { margin-top: 24px; margin-bottom: 38px; }
+body.site-v02 .v15-video-grid { gap: 18px; }
+body.site-v02 .v15-video-library-link { margin-top: 15px; }
+body.site-v02 .contact-grid { gap: clamp(28px, 5vw, 64px); }
+body.site-v02 .contact-note { margin-top: 22px; padding-block: 14px; }
+body.site-v02 .footer-top { gap: clamp(20px, 3vw, 32px); padding-block: 34px 28px; }
+body.site-v02 .footer-bottom { padding-block: 12px 15px; }
+
+@media (max-width: 760px) {
+  body.site-v02:not(.page-realisation) .section { padding-block: 24px; }
+  body.site-v02:not(.page-realisation) .section + .section { padding-top: 18px; }
+  body.site-v02:not(.page-realisation) .page-title { padding-bottom: 14px; }
+  body.site-v02:not(.page-realisation) .page-main { padding-block: 26px 34px; }
+  body.site-v02 .hero { padding-block: 28px; }
+  body.site-v02 .intro-section { padding-block: 30px 36px; }
+  body.site-v02 .method-section,
+  body.site-v02 .assurance-section,
+  body.site-v02 .gallery-teaser,
+  body.site-v02 .budget-band { padding-block: 28px; }
+  body.site-v02 .steps-list li { padding-bottom: 15px; }
+  body.site-v02 .steps-list li + li { padding-top: 14px; }
+  body.site-v02 .closing-cta { margin-bottom: 30px; padding: 23px; }
+  body.site-v02 .footer-top { padding-block: 28px 22px; }
+}

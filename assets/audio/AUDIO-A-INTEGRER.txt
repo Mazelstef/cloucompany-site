@@ -1,0 +1,8 @@
+﻿V25 — niveaux audio des vidéos
+
+Visite virtuelle 3D : Natural de 331music, abaissé de 24 dB, avec fondus de 1,8 s au début et 3 s à la fin. La vidéo garde sa vitesse normale. La source silencieuse est conservée.
+
+Chantier réel · extrait d’une minute : le son est abaissé de 8 dB dans la copie utilisée par la page Réalisations :
+assets/video/selection/salle-de-bains-etapes-techniques-60s-volume-reduit.mp4
+
+La vidéo originale salle-de-bains-etapes-techniques-60s.mp4 est conservée séparément. V25 reste un prototype local non publié.

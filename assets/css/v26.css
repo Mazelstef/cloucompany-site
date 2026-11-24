@@ -1,0 +1,16 @@
+﻿/* V26 — conserver le cadrage d’origine des grandes photos. */
+body.site-v02 .hero__figure,
+body.site-v02 .page-hero__figure {
+  aspect-ratio: auto;
+  overflow: visible;
+}
+
+body.site-v02 .hero__figure img,
+body.site-v02 .page-hero__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+

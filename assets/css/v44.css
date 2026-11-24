@@ -1,0 +1,4 @@
+/* V44 — nommer la page par le métier et garder les huit boutons équilibrés. */
+body.site-v02 .masthead .masthead__nav {
+  grid-template-columns: .70fr 1fr .75fr 1.25fr .98fr .88fr 1.48fr .70fr;
+}

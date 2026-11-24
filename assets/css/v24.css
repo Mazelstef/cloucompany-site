@@ -1,0 +1,68 @@
+﻿/* V24 — bandeau lisible, titres sans surtitres, légendes hors des photos. */
+body.site-v02 .masthead__service-line {
+  font-size: clamp(14px, 1.22vw, 22px);
+}
+
+body.site-v02 .hero {
+  padding-top: clamp(24px, 2.8vw, 40px);
+}
+
+body.site-v02:not(.page-realisation) .page-title {
+  padding-top: clamp(12px, 1.2vw, 18px);
+}
+
+body.site-v02 .page-hero {
+  padding-top: clamp(25px, 3.2vw, 42px);
+}
+
+body.site-v02 .hero__figure,
+body.site-v02 .page-hero__figure {
+  aspect-ratio: auto;
+  overflow: visible;
+}
+
+body.site-v02 .hero__figure img,
+body.site-v02 .page-hero__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+body.site-v02 .hero__figure img { aspect-ratio: 1.25; }
+body.site-v02 .page-hero__figure img { aspect-ratio: 1.35; }
+
+body.site-v02 .hero__figure figcaption,
+body.site-v02 .page-hero__figure figcaption {
+  position: static;
+  inset: auto;
+  display: block;
+  width: auto;
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+  padding: 10px 0 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+  box-shadow: none;
+}
+
+body.site-v02 .hero__figure figcaption span { display: none; }
+body.site-v02 .hero__figure figcaption strong { font: 500 16px/1.3 var(--v02-serif); }
+
+@media (max-width: 760px) {
+  body.site-v02 .masthead__service-line {
+    font-size: clamp(8px, 2.5vw, 11px);
+  }
+  body.site-v02 .hero { padding-top: clamp(20px, 5vw, 30px); }
+  body.site-v02 .page-hero { padding-top: clamp(18px, 5vw, 30px); }
+  body.site-v02:not(.page-realisation) .page-title { padding-top: clamp(8px, 2vw, 14px); }
+  body.site-v02 .page-hero__figure .kitchen-hero__caption { position: static; inset: auto; padding: 10px 0 0; background: none; }
+}
+/* Le premier texte de la page commence plus près du bandeau. */
+body.site-v02 .hero__copy,
+body.site-v02 .page-hero > div:first-child { align-self: start; }

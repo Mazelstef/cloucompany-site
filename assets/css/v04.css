@@ -1,0 +1,10 @@
+/* V04 — l’assurance apparaît dans le message principal et renvoie à son détail. */
+.site-v02 .hero__lead .hero-insurance-link {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.site-v02 .hero__lead .hero-insurance-link:hover { color: var(--gold-dark); }
+.site-v02 .hero__lead .hero-insurance-link:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 3px; }

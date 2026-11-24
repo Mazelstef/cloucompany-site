@@ -1,0 +1,27 @@
+/* V29 — one persistent return-to-top control on the realizations page. */
+body.page-realisation .back-to-top--fixed {
+  position: fixed;
+  z-index: 8;
+  right: clamp(16px, 2vw, 24px);
+  bottom: clamp(16px, 2vw, 24px);
+  box-shadow: 0 4px 14px rgb(35 39 37 / 20%);
+}
+
+body.page-realisation .back-to-top--fixed:hover {
+  transform: translateY(-2px);
+}
+
+body.page-realisation .section-heading--wide {
+  max-width: none;
+}
+
+body.page-realisation .section-heading--wide h2 {
+  max-width: 850px;
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  body.page-realisation .section-heading--wide h2 {
+    font-size: clamp(25px, 7.5vw, 34px);
+  }
+}

@@ -1,0 +1,27 @@
+/* V10 — a closer transition from the introduction into the method steps. */
+.site-v02 .method-page-title {
+  padding-top: clamp(38px, 4.6vw, 58px);
+  padding-bottom: clamp(18px, 2.2vw, 28px);
+}
+.site-v02 .method-steps-section {
+  padding-top: 0;
+  padding-bottom: clamp(56px, 6vw, 76px);
+}
+.site-v02 .method-steps { max-width: 980px; }
+.site-v02 .method-steps li {
+  grid-template-columns: 64px 1fr;
+  gap: clamp(16px, 2vw, 22px);
+  padding-block: clamp(18px, 2vw, 22px);
+}
+.site-v02 .method-steps h2 { margin-bottom: 6px; }
+
+@media (max-width: 720px) {
+  .site-v02 .method-page-title { padding-top: 34px; padding-bottom: 18px; }
+  .site-v02 .method-steps-section { padding-block: 0 48px; }
+  .site-v02 .method-steps li {
+    grid-template-columns: 42px 1fr;
+    gap: 12px;
+    padding-block: 17px;
+  }
+  .site-v02 .method-steps h2 { font-size: 25px; }
+}

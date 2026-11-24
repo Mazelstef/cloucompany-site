@@ -1,0 +1,10 @@
+/* V05 — consultation et téléchargement directs de l’attestation annuelle. */
+.site-v02 .insurance-document-panel { display: grid; gap: 10px; }
+.site-v02 .insurance-period--link { color: var(--ink); text-decoration: none; transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
+.site-v02 .insurance-period--link:hover { transform: translateY(-2px); border-color: #c7ad81; box-shadow: 0 18px 44px #332e2518; }
+.site-v02 .insurance-period--link:focus-visible { outline: 3px solid #b58b4c88; outline-offset: 4px; }
+.site-v02 .insurance-open-label { display: flex; align-items: center; gap: 8px; margin-top: 8px; color: var(--gold-dark) !important; font-size: 13px !important; font-weight: 750; }
+.site-v02 .insurance-open-label b { font-size: 17px; }
+.site-v02 .insurance-download-link { justify-self: start; display: inline-flex; align-items: center; gap: 9px; color: var(--ink); font-size: 13px; font-weight: 700; text-decoration-color: #c7ad81; text-underline-offset: 4px; }
+.site-v02 .insurance-download-link span { color: var(--gold-dark); font-size: 16px; }
+.site-v02 .insurance-download-link:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 4px; }

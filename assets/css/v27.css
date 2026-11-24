@@ -1,0 +1,16 @@
+/* V27 — inverser les blocs de la section « Avant le démarrage » sur ordinateur. */
+@media (min-width: 961px) {
+  .site-v02 .insurance-steps {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .site-v02 .insurance-steps > div:first-child {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .site-v02 .insurance-steps > .insurance-check {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}

@@ -1,0 +1,11 @@
+/* V09 — hiérarchie simple entre le flipbook et son PDF. */
+.site-v02 .flipbook-actions {
+  justify-content: flex-start;
+  gap: 18px 30px;
+  padding-top: 22px;
+}
+.site-v02 .flipbook-actions .button { min-height: 52px; }
+.site-v02 .flipbook-actions .text-link { color: #696760; font-size: 14px; }
+@media (max-width: 700px) {
+  .site-v02 .flipbook-actions { align-items: flex-start; flex-direction: column; gap: 16px; }
+}

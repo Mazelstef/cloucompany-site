@@ -1,0 +1,29 @@
+/* V38 — portrait images fill a portrait frame between the carousel arrows. */
+body.page-realisation .progression-carousel__frame.is-portrait {
+  width: min(100%, 46.5vh, 465px);
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 3 / 4;
+}
+
+body.page-realisation .progression-carousel__frame.is-portrait .progression-carousel__image {
+  object-fit: cover;
+}
+
+body.page-realisation .progression-modal.is-fullscreen .progression-carousel__frame.is-portrait,
+body.page-realisation .progression-modal:fullscreen .progression-carousel__frame.is-portrait {
+  width: min(100%, calc((100dvh - 190px) * .75), 750px);
+  height: auto;
+  aspect-ratio: 3 / 4;
+}
+
+@media (max-width: 720px) {
+  body.page-realisation .progression-carousel__frame.is-portrait {
+    width: min(100%, 37.5vh, 285px);
+  }
+
+  body.page-realisation .progression-modal.is-fullscreen .progression-carousel__frame.is-portrait,
+  body.page-realisation .progression-modal:fullscreen .progression-carousel__frame.is-portrait {
+    width: min(100%, calc((100dvh - 150px) * .75), 750px);
+  }
+}

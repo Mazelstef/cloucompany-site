@@ -1,0 +1,10 @@
+/* V32 — align the hours banner with the full-width flipbook viewer. */
+body.site-v02 .flipbook-feature--journey .flipbook-feature__heading {
+  margin-bottom: 0;
+}
+
+body.site-v02 .flipbook-feature--journey > .journey-hours {
+  width: 100%;
+  max-width: none;
+  margin: 14px auto clamp(18px, 2.4vw, 28px);
+}

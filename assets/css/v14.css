@@ -1,0 +1,43 @@
+/* V14 — compact footer links and crop the supplied transparent brand canvas in CSS. */
+.site-v02 .brand-lockup {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 956 / 416;
+  overflow: hidden;
+  flex: none;
+}
+.site-v02 .brand-lockup__image {
+  position: absolute;
+  top: -54.09%;
+  left: -94.14%;
+  display: block;
+  width: 200.84% !important;
+  max-width: none !important;
+  max-height: none !important;
+  height: auto !important;
+  object-fit: initial !important;
+}
+.site-v02 .nav-brand--image .brand-lockup--compact { width: 100%; }
+.site-v02 .footer-brand .nav-brand--image { width: min(100%, 190px); }
+.site-v02 .about-mark--image .brand-lockup--about { width: min(100%, 380px); }
+
+.site-footer .footer-top {
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 26px;
+  padding-block: 28px 22px;
+}
+.site-footer .footer-top > div { gap: 6px; }
+.site-footer .footer-top h2 { margin-bottom: 3px; }
+.footer-discover__links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 16px;
+}
+
+@media (max-width: 700px) {
+  .site-v02 .nav-brand--image { width: 112px; }
+  .site-v02 .footer-brand .nav-brand--image { width: min(100%, 160px); }
+  .site-v02 .about-mark--image .brand-lockup--about { width: min(100%, 330px); }
+  .site-footer .footer-top { gap: 22px 18px; padding-block: 24px 20px; }
+}

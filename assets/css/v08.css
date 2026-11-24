@@ -1,0 +1,49 @@
+/* V08 — identité graphique originale fournie par Patrick. */
+.site-v02 .nav-brand--image {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: clamp(98px, 9vw, 138px);
+  flex: 0 0 auto;
+  line-height: 0;
+}
+.site-v02 .nav-brand--image img {
+  display: block;
+  width: 100%;
+  max-height: 48px;
+  height: auto;
+  object-fit: contain;
+}
+.site-v02 .footer-brand .nav-brand--image { width: min(100%, 164px); }
+.site-v02 .footer-brand .nav-brand--image img { max-height: 58px; }
+.site-v02 .about-mark--image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(22px, 3vw, 36px);
+  min-height: 390px;
+  padding: clamp(26px, 4vw, 50px);
+}
+.site-v02 .about-mark--image img {
+  display: block;
+  width: min(100%, 430px);
+  max-height: 200px;
+  height: auto;
+  object-fit: contain;
+}
+.site-v02 .about-mark--image small {
+  color: #987340;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: .16em;
+  text-align: center;
+  text-transform: uppercase;
+}
+@media (max-width: 700px) {
+  .site-v02 .nav-brand--image { width: 108px; }
+  .site-v02 .nav-brand--image img { max-height: 38px; }
+  .site-v02 .footer-brand .nav-brand--image { width: 144px; }
+  .site-v02 .about-mark--image { min-height: 280px; }
+  .site-v02 .about-mark--image img { width: min(100%, 350px); max-height: 155px; }
+}

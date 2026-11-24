@@ -1,0 +1,33 @@
+/* V36 — controls and accessible image carousel for the progression modal. */
+body.page-realisation .progression-open { justify-self: start; margin-top: 6px; padding: 9px 16px; border: 1px solid #cbd0cd; border-radius: 999px; background: #e5e7e5; color: #363b38; font: 600 13px var(--sans); cursor: pointer; transition: background-color .18s ease, color .18s ease; }
+body.page-realisation .progression-open:hover { background: #d8dcda; color: #202422; }
+body.page-realisation .progression-open:focus-visible,
+body.page-realisation .progression-carousel__control:focus-visible,
+body.page-realisation .progression-modal__close:focus-visible { outline: 3px solid var(--gold-dark); outline-offset: 3px; }
+body.page-realisation .progression-modal { width: min(1040px, calc(100vw - 32px)); max-width: calc(100vw - 32px); max-height: calc(100dvh - 32px); margin: auto; padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); color: var(--ink); box-shadow: 0 24px 80px rgba(20, 22, 20, .3); }
+body.page-realisation .progression-modal::backdrop { background: rgba(24, 27, 25, .72); backdrop-filter: blur(3px); }
+body.page-realisation .progression-modal__panel { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; max-height: calc(100dvh - 32px); }
+body.page-realisation .progression-modal__header { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 20px 24px 16px; border-bottom: 1px solid var(--line); }
+body.page-realisation .progression-modal__title { margin: 0; font: 500 clamp(23px, 3vw, 34px)/1.16 var(--serif); }
+body.page-realisation .progression-modal__close { display: grid; flex: none; width: 42px; height: 42px; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: #fff; color: var(--ink); font: 400 28px/1 var(--sans); cursor: pointer; }
+body.page-realisation .progression-carousel { display: grid; grid-template-columns: 48px minmax(0, 1fr) 48px; align-items: center; gap: 16px; min-height: 0; padding: 18px 24px 10px; }
+body.page-realisation .progression-carousel__control { display: grid; width: 46px; height: 46px; place-items: center; border: 1px solid #cbd0cd; border-radius: 50%; background: #e5e7e5; color: #303531; font: 400 24px/1 var(--sans); cursor: pointer; }
+body.page-realisation .progression-carousel__control:hover { background: #d8dcda; }
+body.page-realisation .progression-carousel__slide { display: grid; min-width: 0; justify-items: center; gap: 10px; margin: 0; }
+body.page-realisation .progression-carousel__frame { display: grid; width: 100%; height: min(62vh, 620px); min-height: 180px; place-items: center; overflow: hidden; border-radius: 6px; background: #f2efe9; }
+body.page-realisation .progression-carousel__image { display: block; width: 100%; height: 100%; object-fit: contain; }
+body.page-realisation .progression-carousel__caption { min-height: 1.4em; color: var(--muted); font-size: 14px; text-align: center; }
+body.page-realisation .progression-carousel__count { margin: 0; padding: 8px 16px 18px; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; text-align: center; }
+@media (max-width: 720px) {
+  body.page-realisation .progression-modal { width: calc(100vw - 16px); max-width: calc(100vw - 16px); max-height: calc(100dvh - 16px); border-radius: 10px; }
+  body.page-realisation .progression-modal__panel { max-height: calc(100dvh - 16px); }
+  body.page-realisation .progression-modal__header { gap: 10px; padding: 14px 14px 12px; }
+  body.page-realisation .progression-modal__title { font-size: clamp(21px, 6vw, 28px); }
+  body.page-realisation .progression-modal__close { width: 38px; height: 38px; }
+  body.page-realisation .progression-carousel { grid-template-columns: 36px minmax(0, 1fr) 36px; gap: 5px; padding: 12px 8px 6px; }
+  body.page-realisation .progression-carousel__control { width: 34px; height: 34px; font-size: 20px; }
+  body.page-realisation .progression-carousel__frame { height: min(50vh, 380px); min-height: 130px; }
+  body.page-realisation .progression-carousel__caption { font-size: 12px; }
+  body.page-realisation .progression-carousel__count { padding: 6px 12px 12px; }
+}
+@media (prefers-reduced-motion: reduce) { body.page-realisation .progression-open { transition: none; } }

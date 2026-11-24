@@ -1,0 +1,4 @@
+/* V30 — center the progression section on the shared content grid. */
+body.page-realisation .progression-section {
+  margin-inline: auto;
+}

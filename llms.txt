@@ -1,0 +1,18 @@
+# Clou & C°
+
+> Artisan en rénovation de cuisines et de salles de bains à Bordeaux et en Gironde. Le site présente les services, la méthode de travail, les réalisations photographiées et des projets de conception 3D.
+
+## Pages principales
+- [Accueil](https://www.cloucompany.com/): activités, zone d’intervention et accès aux spécialités.
+- [Rénovation de cuisines](https://www.cloucompany.com/cuisines.html): agencement, pose de mobilier de cuisine, rangements, plans de travail et finitions.
+- [Rénovation de salles de bains](https://www.cloucompany.com/salles-de-bains.html): douche à l’italienne, revêtements, meuble vasque, équipements et finitions.
+- [Nos services et méthode](https://www.cloucompany.com/savoir-faire.html): préparation, réseaux, étanchéité, équipements et déroulement du chantier.
+- [Réalisations](https://www.cloucompany.com/galerie.html): photos, étapes de chantier et vidéos.
+- [Mon métier, ma passion](https://www.cloucompany.com/galerie-complete.html): deux carrousels indépendants de photos de chantiers, plans et projets 3D.
+- [Conception 3D](https://www.cloucompany.com/conception-3d.html): proposition virtuelle de salle de bains, clairement distincte d’un chantier réalisé.
+- [Contact](https://www.cloucompany.com/contact.html): coordonnées de l’entreprise.
+
+## Informations éditoriales
+- Zone indiquée sur le site : Bordeaux et la Gironde.
+- Les rendus 3D représentent des propositions de conception, pas des travaux réalisés.
+- Les photographies de chantier et les projets de conception sont identifiés séparément.

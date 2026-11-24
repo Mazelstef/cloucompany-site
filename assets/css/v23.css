@@ -1,0 +1,36 @@
+/* V23 — bandeau gris un peu plus lisible sur ordinateur. */
+body.site-v02 .masthead__service-line {
+  font-size: clamp(13px, 1.12vw, 20px);
+}
+
+@media (max-width: 760px) {
+  body.site-v02 .masthead__service-line {
+    font-size: clamp(7px, 2.2vw, 11px);
+  }
+}
+
+/* V23 — retour discret au titre de la galerie. */
+body.site-v02 .back-to-top {
+  width: 38px;
+  min-width: 38px;
+  height: 38px;
+  min-height: 38px;
+  flex: 0 0 38px;
+  gap: 0;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 21px;
+  line-height: 1;
+}
+body.site-v02 .back-to-top span { transform: translateY(-1px); }
+
+@media (max-width: 760px) {
+  body.site-v02 .back-to-top {
+    width: 36px;
+    min-width: 36px;
+    height: 36px;
+    min-height: 36px;
+    flex-basis: 36px;
+    font-size: 19px;
+  }
+}
